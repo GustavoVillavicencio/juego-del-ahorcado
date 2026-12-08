@@ -114,7 +114,7 @@ AHORCADO = [
 # -----------------------------------------------------
 
 def seleccionar_palabra(dificultad):
-    """Selecciona una palabra según la dificultad."""
+    """Selecciona una palabra aleatoria según la dificultad."""
     return random.choice(PALABRAS[dificultad])
 
 
@@ -293,11 +293,40 @@ def iniciar_juego(dificultad):
 
     print("================================")
 
-    input("\nPresiona ENTER para continuar...")
+
+# -----------------------------------------------------
+# 7. MENÚ DESPUÉS DE CADA PARTIDA
+# -----------------------------------------------------
+
+def menu_final_partida():
+
+    while True:
+
+        print("\n================================")
+        print("       FIN DE LA PARTIDA")
+        print("================================")
+
+        print("1. Jugar otra partida")
+        print("2. Volver al menú principal")
+        print("3. Salir del juego")
+
+        opcion = input("\nSelecciona una opción: ").strip()
+
+        if opcion == "1":
+            return "REPETIR"
+
+        elif opcion == "2":
+            return "MENU"
+
+        elif opcion == "3":
+            return "SALIR"
+
+        else:
+            print("\nOpción inválida. Selecciona 1, 2 o 3.")
 
 
 # -----------------------------------------------------
-# 7. MENÚ PRINCIPAL
+# 8. MENÚ PRINCIPAL
 # -----------------------------------------------------
 
 def mostrar_menu():
@@ -314,7 +343,7 @@ def mostrar_menu():
 
 
 # -----------------------------------------------------
-# 8. FUNCIÓN PRINCIPAL DEL PROGRAMA
+# 9. FUNCIÓN PRINCIPAL DEL PROGRAMA
 # -----------------------------------------------------
 
 def iniciar_programa():
@@ -330,7 +359,24 @@ def iniciar_programa():
             dificultad = seleccionar_dificultad()
 
             if dificultad is not None:
-                iniciar_juego(dificultad)
+
+                # Permite jugar varias partidas consecutivas
+                while True:
+
+                    iniciar_juego(dificultad)
+
+                    decision = menu_final_partida()
+
+                    if decision == "REPETIR":
+                        continue
+
+                    elif decision == "MENU":
+                        break
+
+                    elif decision == "SALIR":
+                        print("\nGracias por jugar.")
+                        print("¡Hasta pronto!")
+                        return
 
         elif opcion == "2":
 
@@ -348,7 +394,7 @@ def iniciar_programa():
 
 
 # -----------------------------------------------------
-# 9. EJECUTAR EL PROGRAMA
+# 10. EJECUTAR EL PROGRAMA
 # -----------------------------------------------------
 
 if __name__ == "__main__":
