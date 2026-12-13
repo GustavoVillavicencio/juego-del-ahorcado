@@ -1,81 +1,97 @@
+# Juego del Ahorcado
 
-# JUEGO DEL AHORCADO
+## 1. Información general
 
-## 1. Descripción del proyecto
+- **Nombre del proyecto:** Juego del Ahorcado tradicional en Python.
+- **Integrante:** Segundo Villavicencio.
+- **Institución:** Universidad Internacional del Ecuador (UIDE).
+- **Carrera:** Ingeniería de Software.
+- **Fecha de entrega:** 9 de diciembre de 2026.
 
-El Juego del Ahorcado es una aplicación desarrollada en Python que permite al usuario descubrir una palabra secreta mediante el ingreso de letras.
+## 2. Descripción del proyecto
 
-El sistema selecciona palabras aleatorias y ofrece diferentes niveles de dificultad, cada uno con una cantidad determinada de intentos.
+El Juego del Ahorcado es una aplicación desarrollada en Python que adapta a un entorno digital el tradicional juego de adivinar una palabra. El programa se ejecuta en la consola y permite que una persona descubra una palabra secreta ingresando letras.
 
-Este proyecto fue desarrollado como parte de las actividades académicas de Ingeniería de Software.
+En cada partida, el sistema selecciona aleatoriamente una palabra de acuerdo con el nivel de dificultad elegido. El jugador dispone de una cantidad limitada de intentos y recibe información sobre las letras utilizadas, los aciertos y los errores.
 
-## 2. Objetivo
+## 3. Problema y propósito
 
-Desarrollar un programa interactivo que permita aplicar los fundamentos de programación mediante el uso de variables, listas, diccionarios, funciones, estructuras condicionales y ciclos repetitivos.
+Los juegos tradicionales también pueden trasladarse a entornos digitales mediante el desarrollo de programas informáticos. Este proyecto toma el Juego del Ahorcado como ejemplo práctico para convertir una actividad recreativa conocida en una aplicación interactiva.
 
-## 3. Tecnologías utilizadas
+Además de ofrecer una alternativa de entretenimiento, el juego puede servir como ejercicio de reconocimiento de letras, atención, deducción y vocabulario. Estos son beneficios potenciales de la actividad; no representan resultados de una evaluación formal realizada a jugadores.
 
-- Lenguaje de programación: Python 3.
-- Entorno de desarrollo: Visual Studio Code.
-- Control de versiones: Git.
-- Repositorio: GitHub.
+## 4. Objetivo del sistema
 
-## 4. Funcionalidades principales
+Desarrollar una aplicación de consola en Python que permita jugar al Ahorcado mediante la selección aleatoria de palabras, la validación de letras ingresadas y el control de intentos, incorporando diferentes niveles de dificultad y opciones para repetir o finalizar una partida.
 
-- Selección aleatoria de palabras.
-- Tres niveles de dificultad.
-- Representación de la palabra mediante guiones.
-- Validación de letras ingresadas.
-- Control de letras repetidas.
-- Reducción de intentos por errores.
-- Representación gráfica del ahorcado en consola.
-- Detección de victoria y derrota.
-- Opción para jugar nuevamente.
-- Menú principal e instrucciones.
+## 5. Funcionalidades principales
 
-## 5. Niveles de dificultad
+- Presentar un menú principal para iniciar una partida, consultar las instrucciones o salir.
+- Permitir seleccionar tres niveles de dificultad: fácil, medio y difícil.
+- Seleccionar aleatoriamente una palabra según el nivel elegido.
+- Mostrar la palabra oculta mediante guiones y revelar las letras acertadas.
+- Validar que el jugador ingrese una sola letra del alfabeto.
+- Convertir las letras ingresadas a mayúsculas para realizar la comparación.
+- Evitar que una letra utilizada anteriormente se contabilice nuevamente.
+- Descontar un intento cuando la letra ingresada no pertenece a la palabra.
+- Mostrar en consola las etapas del dibujo del ahorcado.
+- Identificar cuándo el jugador gana o pierde y revelar la palabra al finalizar.
+- Permitir jugar otra partida, regresar al menú principal o salir del programa.
 
-| Nivel | Intentos |
+## 6. Niveles de dificultad
+
+| Nivel | Intentos disponibles |
 |---|---:|
 | Fácil | 8 |
 | Medio | 6 |
 | Difícil | 4 |
 
-## 6. Estructura del proyecto
+## 7. Herramientas y tecnologías
 
+- **Lenguaje:** Python 3.
+- **Entorno de desarrollo:** Visual Studio Code.
+- **Control de versiones:** Git.
+- **Repositorio:** GitHub.
+- **Diseño de diagramas:** diagrams.net (Draw.io).
+
+El programa utiliza las herramientas y estructuras básicas de Python, como variables, listas, diccionarios, funciones, estructuras condicionales y ciclos repetitivos. Para jugar no se requiere conexión a Internet ni una base de datos, una vez que el código está disponible en el equipo.
+
+## 8. Estructura del proyecto
+
+```text
 juego-del-ahorcado/
 │
-├── diagramas/
-│   └── Diagramas del proyecto
-│
+├── diagramas/       # Diagramas funcionales y de arquitectura
 ├── src/
-│   └── main.py
-│
+│   └── main.py      # Código fuente principal
 ├── .gitignore
-└── README.md
+└── README.md        # Documentación del proyecto
+```
 
-## 7. Requisitos
+## 9. Requisitos y ejecución
 
-- Tener instalado Python 3.
-- Disponer de Visual Studio Code o una terminal.
-- Descargar o clonar el repositorio.
+**Requisito:** tener Python 3 instalado en el equipo.
 
-## 8. Ejecución del programa
+Para ejecutar el proyecto desde la carpeta principal del repositorio, abrir una terminal y escribir:
 
-Desde la terminal, ejecutar:
-
+```bash
 python src/main.py
+```
 
-## 9. Funcionamiento
+En algunos equipos puede ser necesario utilizar `python3` en lugar de `python`.
 
-Al iniciar el programa, el usuario encuentra un menú principal que permite iniciar una partida, consultar las instrucciones o salir.
+## 10. Relación con el impacto de las nuevas tecnologías en la sociedad
 
-Al comenzar una partida, selecciona el nivel de dificultad. El sistema escoge una palabra aleatoria y solicita ingresar letras hasta descubrirla o agotar los intentos.
+El proyecto muestra cómo el desarrollo de software permite adaptar una actividad recreativa tradicional a un formato digital e interactivo. Mediante una aplicación sencilla, el usuario puede jugar desde un computador y elegir entre distintos niveles de dificultad.
 
-Al finalizar, el jugador puede iniciar otra partida, regresar al menú principal o salir del programa.
+Su aporte es principalmente educativo y demostrativo: evidencia que los conocimientos de programación pueden utilizarse para crear soluciones informáticas funcionales a partir de actividades conocidas. También plantea un uso recreativo de la tecnología que puede favorecer la práctica de habilidades como la atención, la identificación de letras y la deducción durante el juego.
 
-## 10. Autor
+## 11. Alcance y limitaciones
 
-Segundo Villavicencio
+- El sistema está diseñado para un solo jugador.
+- La interacción se realiza mediante la consola; no cuenta con una interfaz gráfica.
+- Las palabras disponibles están definidas previamente en el código y organizadas por dificultad.
+- El programa no guarda historiales, puntajes ni estadísticas de las partidas.
+- No incluye modo multijugador ni conexión a servicios en línea.
 
-Proyecto académico de Ingeniería de Software.
+Estas limitaciones delimitan el alcance de esta versión académica y permiten identificar posibles mejoras para versiones futuras.
